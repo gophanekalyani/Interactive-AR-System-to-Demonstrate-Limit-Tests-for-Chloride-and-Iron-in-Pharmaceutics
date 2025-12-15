@@ -1,0 +1,95 @@
+{
+  "name": "Experiment",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Experiment title"
+    },
+    "aim": {
+      "type": "string",
+      "description": "Experiment aim"
+    },
+    "requirements": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Equipment required"
+    },
+    "chemicals": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Chemicals needed"
+    },
+    "principle": {
+      "type": "string",
+      "description": "Scientific principle"
+    },
+    "procedure": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "step": {
+            "type": "number"
+          },
+          "test_action": {
+            "type": "string"
+          },
+          "standard_action": {
+            "type": "string"
+          },
+          "voice_instruction": {
+            "type": "string"
+          }
+        }
+      },
+      "description": "Step by step procedure"
+    },
+    "observation_criteria": {
+      "type": "object",
+      "properties": {
+        "pass_condition": {
+          "type": "string"
+        },
+        "fail_condition": {
+          "type": "string"
+        }
+      }
+    },
+    "quiz_questions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "question": {
+            "type": "string"
+          },
+          "options": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "correct_answer": {
+            "type": "number"
+          },
+          "explanation": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "required": [
+    "title",
+    "aim",
+    "requirements",
+    "chemicals",
+    "principle",
+    "procedure"
+  ]
+}

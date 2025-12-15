@@ -1,0 +1,51 @@
+{
+  "name": "ExperimentSession",
+  "type": "object",
+  "properties": {
+    "experiment_id": {
+      "type": "string",
+      "description": "ID of the experiment"
+    },
+    "experiment_title": {
+      "type": "string",
+      "description": "Title of the experiment"
+    },
+    "user_email": {
+      "type": "string",
+      "description": "Email of the user"
+    },
+    "user_name": {
+      "type": "string",
+      "description": "Name of the user"
+    },
+    "start_time": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the experiment started"
+    },
+    "end_time": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the experiment ended"
+    },
+    "duration_minutes": {
+      "type": "number",
+      "description": "Duration in minutes"
+    },
+    "completed": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether experiment was completed"
+    },
+    "quiz_score": {
+      "type": "number",
+      "description": "Quiz score if taken"
+    }
+  },
+  "required": [
+    "experiment_id",
+    "experiment_title",
+    "user_email",
+    "start_time"
+  ]
+}

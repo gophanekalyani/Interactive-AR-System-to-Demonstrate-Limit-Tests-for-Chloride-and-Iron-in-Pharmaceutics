@@ -1,0 +1,45 @@
+{
+  "name": "QuizResult",
+  "type": "object",
+  "properties": {
+    "experiment_id": {
+      "type": "string",
+      "description": "ID of the experiment"
+    },
+    "experiment_title": {
+      "type": "string",
+      "description": "Title of the experiment"
+    },
+    "score": {
+      "type": "number",
+      "description": "Quiz score out of total questions"
+    },
+    "total_questions": {
+      "type": "number",
+      "description": "Total number of questions"
+    },
+    "percentage": {
+      "type": "number",
+      "description": "Score percentage"
+    },
+    "passed": {
+      "type": "boolean",
+      "description": "Whether the user passed (>= 70%)"
+    },
+    "time_taken": {
+      "type": "number",
+      "description": "Time taken in seconds"
+    },
+    "user_email": {
+      "type": "string",
+      "description": "Email of the user who took the quiz"
+    }
+  },
+  "required": [
+    "experiment_id",
+    "score",
+    "total_questions",
+    "percentage",
+    "passed"
+  ]
+}
